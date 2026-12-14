@@ -26,17 +26,6 @@
   <img src="assets/screenshot.png" width="720" alt="SeshDock showing projects grouped by folder with their AI coding sessions">
 </p>
 
----
-
-## Why this exists
-
-I built this tool while I was angry. I opened my laptop to work, launched Claude Code in the project folder, and couldn’t find my session. This has happened to me so many times, which made me even angrier, especially since I have the memory of a goldfish and never remember which folder the project is in or where the session is saved.
-
-So I built this tool in a bit over an hour. I told Claude what I wanted and guided it step by step until it did what I needed.
-
-It’s open source for anyone who runs into the same problem. Claude will write the rest of the docs.
-
----
 
 ## What it does
 
